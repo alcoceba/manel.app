@@ -2,16 +2,14 @@
 
 > Software Engineer with 14+ years of experience building web applications, based in Barcelona.
 
-## About
-
 Manel is a Software Engineer specializing in modern web development, frontend architecture, and component-driven web applications using JavaScript, TypeScript, React, Next.js, and modern web technologies.
 
 Open to connecting, sharing ideas, or talking about tech challenges and projects.
 
 ## Links
 
-- Website: https://manel.is-a.dev/
-- LinkedIn: https://www.linkedin.com/in/alcoceba/
-- GitHub: https://github.com/alcoceba/
-- daily.dev: https://app.daily.dev/alcoceba/
-- Source Code: https://github.com/alcoceba/manel.app
+- [Website](https://manel.is-a.dev/): Personal landing page and interactive terminal.
+- [LinkedIn](https://www.linkedin.com/in/alcoceba/): Professional profile and work experience.
+- [GitHub](https://github.com/alcoceba/): Open-source projects and code repositories.
+- [daily.dev](https://app.daily.dev/alcoceba/): Developer community profile.
+- [Source Code](https://github.com/alcoceba/manel.app): Source repository for this website.
